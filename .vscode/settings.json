@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "stdlib.h": "c"
+    },
+    "cmake.debugConfig": {
+        "args": ["48","18"]
+    }
+}
